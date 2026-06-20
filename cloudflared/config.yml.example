@@ -1,0 +1,11 @@
+# Save this as ~/.cloudflared/config.yml
+# Replace the tunnel ID, credentials path, and hostname with your own values
+# (you'll get the real tunnel ID after running `cloudflared tunnel create`).
+
+tunnel: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+credentials-file: /root/.cloudflared/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.json
+
+ingress:
+  - hostname: student.student-demo.xyz
+    service: http://localhost:30080
+  - service: http_status:404
