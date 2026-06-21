@@ -18,7 +18,7 @@ cd student-management-system
 docker compose up -d --build
 ```
 
-Open **http://localhost:8080** — you should see two sample students and be
+Open **http://localhost:8081** — you should see two sample students and be
 able to add / edit / delete. If MySQL isn't ready yet on first boot, wait
 ~10 seconds and refresh (the healthcheck handles this on subsequent runs).
 

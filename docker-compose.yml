@@ -2,7 +2,7 @@ services:
   php:
     build: .
     ports:
-      - "8080:80"
+      - "8081:80"
     environment:
       DB_HOST: mysql
       DB_NAME: studentdb
